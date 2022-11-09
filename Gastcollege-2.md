@@ -30,3 +30,9 @@ de inhoud van het verhaal van de klant te begrijpen
 ## Reflectie
 - WCAG, accesbility
 - World Consortion for Accessibility Guidelines
+
+- NIH, Not Invented Here
+ - Kijk wat er al bestaat, maak niet alles zelf, heel vaak is het er al. Investeer tijd in dit onderzoek
+
+- YAK
+ - Het doel uit het oog verliezen, te vele de diepte in gaan en te veel bezig zijn met randzaken
